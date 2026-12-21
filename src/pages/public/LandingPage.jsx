@@ -1,4 +1,4 @@
-import { ArrowRight, Building2, ShieldCheck, Wrench } from 'lucide-react'
+import { ArrowRight, Building2, MapPin, ShieldCheck, Wrench } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useApp } from '../../context/AppContext'
 import OptimizedImage from '../../components/common/OptimizedImage'
@@ -148,7 +148,7 @@ export default function LandingPage() {
 							</div>
 						</article>
 						<article className="feature-card location-card">
-							<MapPin />
+						<MapPin />
 							<h3>Campus locations</h3>
 							<p>7 buildings · 42 floors · 210 rooms</p>
 							<div
